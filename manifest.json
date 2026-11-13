@@ -1,0 +1,516 @@
+{
+ "version": 1,
+ "built": "2026-11-13T13:02:33.812Z",
+ "sets": {
+  "male": {
+   "folder": "man",
+   "levels": {
+    "2": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 471463,
+      "sha256": "c189c315232ccc80"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 49012,
+      "sha256": "3119bdc5beed8f18"
+     }
+    ],
+    "3": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 520603,
+      "sha256": "b85adc793c994cf7"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 59124,
+      "sha256": "b7f3a904c9a0c0ab"
+     }
+    ],
+    "4": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 745975,
+      "sha256": "27e07ac89790fb25"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 55706,
+      "sha256": "b885915f4e8a490c"
+     }
+    ],
+    "5": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 588820,
+      "sha256": "043b0588f4587073"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 59576,
+      "sha256": "2f2745e8f85d7728"
+     }
+    ],
+    "6": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1223560,
+      "sha256": "54609d1179711a1f"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 58968,
+      "sha256": "d91e5d5f28ecff94"
+     }
+    ],
+    "7": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1398803,
+      "sha256": "78e7ff2a0239f7f8"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 58968,
+      "sha256": "d91e5d5f28ecff94"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 65756,
+      "sha256": "c612d92102a8b2e5"
+     }
+    ],
+    "8": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1627270,
+      "sha256": "715a1a2c3e569ab2"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 65162,
+      "sha256": "09baaff32ff7f1b8"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 69776,
+      "sha256": "b3fd6cdc35a10954"
+     }
+    ],
+    "9": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1678236,
+      "sha256": "1693ac6ca76d3c24"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 61408,
+      "sha256": "b651f90454533797"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 67684,
+      "sha256": "6dc097457d24ba5a"
+     }
+    ],
+    "10": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1014780,
+      "sha256": "71499b318b49d03a"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 59638,
+      "sha256": "1a89bf8917fe5fd5"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 78776,
+      "sha256": "bacae998db12f721"
+     }
+    ],
+    "11": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1042537,
+      "sha256": "858f1add1e457e87"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 70100,
+      "sha256": "8cc387ddd3bdb612"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 75290,
+      "sha256": "d13ed8dd4c618018"
+     }
+    ],
+    "12": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1157390,
+      "sha256": "a2f191496d61cae0"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 75290,
+      "sha256": "d13ed8dd4c618018"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 85340,
+      "sha256": "808b4100b62bbc72"
+     }
+    ],
+    "13": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1290983,
+      "sha256": "5bf52bac7703f371"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 85340,
+      "sha256": "808b4100b62bbc72"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 85518,
+      "sha256": "54f865e8c8ea6b82"
+     }
+    ],
+    "14": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1243318,
+      "sha256": "4cabe277144bd3e9"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 85518,
+      "sha256": "54f865e8c8ea6b82"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 89806,
+      "sha256": "7aa7c7eff5684341"
+     }
+    ],
+    "15": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1214705,
+      "sha256": "d0a0cef7fd3b7ef1"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 89806,
+      "sha256": "7aa7c7eff5684341"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 101952,
+      "sha256": "48c134d5c85d3614"
+     }
+    ],
+    "16": [
+     {
+      "as": "entry.mp4",
+      "bytes": 1195032,
+      "sha256": "e32c6eaa7c79c2e1"
+     },
+     {
+      "as": "cheer.mp4",
+      "bytes": 1287884,
+      "sha256": "118f8f0caf00cfbf"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 101952,
+      "sha256": "48c134d5c85d3614"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 94130,
+      "sha256": "c827cf0fa785d0ae"
+     }
+    ],
+    "17": [
+     {
+      "as": "entry.mp4",
+      "bytes": 1171921,
+      "sha256": "1a1da00b708fdc0a"
+     },
+     {
+      "as": "cheer.mp4",
+      "bytes": 1732349,
+      "sha256": "621a7f4d11723f06"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 94130,
+      "sha256": "c827cf0fa785d0ae"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 90192,
+      "sha256": "e8f34a905b4f226c"
+     }
+    ],
+    "18": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1590684,
+      "sha256": "138850751c99f5c6"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 90192,
+      "sha256": "e8f34a905b4f226c"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 89352,
+      "sha256": "51994d03076e706d"
+     }
+    ],
+    "19": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 2252535,
+      "sha256": "3c605dfa7c710254"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 89352,
+      "sha256": "51994d03076e706d"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 90318,
+      "sha256": "55db4f9e1cd43200"
+     }
+    ],
+    "20": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1731021,
+      "sha256": "8a72122a46f944ad"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 90318,
+      "sha256": "55db4f9e1cd43200"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 91498,
+      "sha256": "c08c635eca45694e"
+     }
+    ],
+    "21": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 2032714,
+      "sha256": "dee2fd1e82b5d4ca"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 91498,
+      "sha256": "c08c635eca45694e"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 97902,
+      "sha256": "0eb0bf1be49fe895"
+     }
+    ],
+    "22": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1683624,
+      "sha256": "489d622358b077d0"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 97902,
+      "sha256": "0eb0bf1be49fe895"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 94038,
+      "sha256": "23782dc0b182e8dd"
+     }
+    ],
+    "23": [
+     {
+      "as": "cheer.mp4",
+      "bytes": 1956679,
+      "sha256": "2f6067768a09aac6"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 94038,
+      "sha256": "23782dc0b182e8dd"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 95074,
+      "sha256": "3237eb45fef771ae"
+     }
+    ],
+    "24": [
+     {
+      "as": "entry.mp4",
+      "bytes": 2165429,
+      "sha256": "80ab4288b763bcfb"
+     },
+     {
+      "as": "cheer.mp4",
+      "bytes": 803864,
+      "sha256": "137d014672858b9a"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 95604,
+      "sha256": "2cafe9e4c9adfacd"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 67074,
+      "sha256": "8e9c27b5af5b8f40"
+     }
+    ],
+    "25": [
+     {
+      "as": "entry.mp4",
+      "bytes": 2231953,
+      "sha256": "27918cf02815a945"
+     },
+     {
+      "as": "cheer.mp4",
+      "bytes": 996192,
+      "sha256": "8dbfd78b41223463"
+     },
+     {
+      "as": "exit.mp4",
+      "bytes": 1060115,
+      "sha256": "3f78fade124a0d23"
+     },
+     {
+      "as": "before.webp",
+      "bytes": 128068,
+      "sha256": "4a82abf83bf15b1f"
+     },
+     {
+      "as": "gear.webp",
+      "bytes": 106758,
+      "sha256": "e0a254b5d3f25ca6"
+     },
+     {
+      "as": "village.webp",
+      "bytes": 155226,
+      "sha256": "c6a3bed30ae514bb"
+     },
+     {
+      "as": "scene1.mp4",
+      "bytes": 1228916,
+      "sha256": "131256f41e481782"
+     },
+     {
+      "as": "scene2.mp4",
+      "bytes": 976059,
+      "sha256": "9ee55653a5b429d8"
+     },
+     {
+      "as": "scene3.mp4",
+      "bytes": 986882,
+      "sha256": "9d48ea1d18d34d4e"
+     }
+    ]
+   }
+  }
+ },
+ "camp": [
+  {
+   "as": "morning.mp4",
+   "bytes": 781076,
+   "sha256": "569f45ff185f4a3c"
+  },
+  {
+   "as": "morning-first.webp",
+   "bytes": 131906,
+   "sha256": "7cfdd8ff68e3ed98"
+  },
+  {
+   "as": "morning-last.webp",
+   "bytes": 129130,
+   "sha256": "ac4dd0f40c2fc48a"
+  },
+  {
+   "as": "out.mp4",
+   "bytes": 957957,
+   "sha256": "cd1198c39609cea4"
+  },
+  {
+   "as": "out-first.webp",
+   "bytes": 162492,
+   "sha256": "fad418e253e47812"
+  },
+  {
+   "as": "out-last.webp",
+   "bytes": 150936,
+   "sha256": "0f9c2f2710118a21"
+  },
+  {
+   "as": "return.mp4",
+   "bytes": 709885,
+   "sha256": "806f09882c202d97"
+  },
+  {
+   "as": "return-first.webp",
+   "bytes": 116398,
+   "sha256": "7fcb5c1fc47190c0"
+  },
+  {
+   "as": "return-last.webp",
+   "bytes": 111038,
+   "sha256": "3982a3e08eab67a7"
+  },
+  {
+   "as": "fire.mp4",
+   "bytes": 670864,
+   "sha256": "2855e3dcb2ae9243"
+  },
+  {
+   "as": "fire-first.webp",
+   "bytes": 85684,
+   "sha256": "ad447e8a90a4fd6d"
+  },
+  {
+   "as": "fire-last.webp",
+   "bytes": 81682,
+   "sha256": "3611a57f6f8ca40a"
+  },
+  {
+   "as": "feast.mp4",
+   "bytes": 672869,
+   "sha256": "15eca9dcb511a2cc"
+  },
+  {
+   "as": "feast-first.webp",
+   "bytes": 107978,
+   "sha256": "70c6b6570a6d0d44"
+  },
+  {
+   "as": "feast-last.webp",
+   "bytes": 107110,
+   "sha256": "8a455ea3aab9456e"
+  }
+ ]
+}
